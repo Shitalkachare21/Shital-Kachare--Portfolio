@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shital Kachare - Computer Science graduate, Python developer and AI/ML enthusiast.">
+  <title>Shital Kachare | Portfolio</title>
+  <style>
+    :root{--bg:#f7f8fc;--surface:#fff;--ink:#172033;--muted:#667085;--accent:#6558d3;--accent2:#16a6a1;--line:#e7e9f1;--shadow:0 16px 45px rgba(29,37,70,.08)}
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:850;font-size:1.15rem;letter-spacing:-.04em}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:24px;align-items:center;color:#475467;font-size:.92rem}
+    .navlinks a:hover{color:var(--accent)}
+    .menu{display:none;background:none;border:0;font-size:1.5rem;color:var(--ink)}
+    .hero{padding:100px 0 82px;background:radial-gradient(circle at 85% 15%,rgba(101,88,211,.13),transparent 28%),radial-gradient(circle at 10% 90%,rgba(22,166,161,.10),transparent 25%)}
+    .hero-grid{display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:55px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid #ddd9ff;background:#f0efff;color:#5145b8;border-radius:99px;font-size:.83rem;font-weight:700}
+    h1{font-size:clamp(2.8rem,6vw,4.8rem);line-height:1.06;letter-spacing:-.065em;margin:22px 0}
+    h1 span{color:var(--accent)}
+    .hero p{max-width:620px;color:var(--muted);font-size:1.08rem}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:12px;font-weight:700;border:1px solid var(--accent);background:var(--accent);color:white;transition:.2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px #6558d333}
+    .btn.outline{background:transparent;color:var(--accent)}
+    .profile-card{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:var(--shadow);text-align:center;position:relative}
+    .avatar{width:145px;height:145px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:linear-gradient(135deg,#6558d3,#16a6a1);color:white;font-size:3rem;font-weight:850;letter-spacing:-.06em;border:8px solid #f1f0ff}
+    .profile-card h2{font-size:1.25rem}.profile-card p{font-size:.9rem;margin:4px auto 16px}
+    .mini-tags{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+    .mini-tags span,.tag{font-size:.78rem;padding:6px 10px;border-radius:99px;background:#f1f2f8;color:#4b5565}
+    section{padding:82px 0}
+    .section-head{margin-bottom:32px}.kicker{color:var(--accent);font-size:.8rem;text-transform:uppercase;letter-spacing:.15em;font-weight:800}
+    h2.section-title{font-size:clamp(2rem,4vw,2.7rem);letter-spacing:-.05em;line-height:1.2;margin-top:7px}
+    .lead{color:var(--muted);max-width:720px;margin-top:12px}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:25px}
+    .panel,.project,.edu-card,.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:var(--shadow)}
+    .panel p{color:var(--muted)}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+    .fact{padding:15px;border-radius:14px;background:#f7f7fc}.fact strong{display:block;font-size:1.1rem}.fact small{color:var(--muted)}
+    .skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .skill-box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
+    .skill-box h3{margin-bottom:14px;font-size:1.02rem}.tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{background:#f1efff;color:#5145b8;font-weight:650}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project{display:flex;flex-direction:column;min-height:230px}
+    .project-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+    .project-icon{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:#f0efff;color:var(--accent);font-size:1.3rem}
+    .project h3{font-size:1.12rem;margin-bottom:7px}.project p{color:var(--muted);font-size:.94rem;flex:1}
+    .project .tags{margin:16px 0}.project-link{color:var(--accent);font-weight:750;font-size:.9rem}
+    .education{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .edu-card{position:relative}.edu-year{color:var(--accent);font-weight:800;font-size:.82rem}.edu-card h3{font-size:1.05rem;margin:8px 0 5px}.edu-card p{color:var(--muted);font-size:.9rem}.score{display:inline-block;margin-top:13px;padding:6px 10px;border-radius:9px;background:#eefaf8;color:#087e78;font-weight:800;font-size:.84rem}
+    .cert{margin-top:18px;padding:22px;border:1px dashed #c9c5f6;border-radius:18px;background:#fbfaff}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .contact-card p{color:var(--muted);margin:8px 0 15px}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.contact-links a{color:var(--accent);font-weight:700;overflow-wrap:anywhere}
+    footer{text-align:center;padding:25px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+    @media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.profile-card{max-width:390px}.skill-groups,.education{grid-template-columns:1fr 1fr}}
+    @media(max-width:600px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:white;padding:20px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.hero{padding:70px 0 55px}section{padding:62px 0}.projects,.skill-groups,.education,.contact-grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">Shital Kachare<span></span></a>
+    <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+    <div class="navlinks" id="navLinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Computer Science Graduate · Mumbai</span>
+        <h1>Hi, I'm <span>Shital Kachare.</span></h1>
+        <p>Aspiring IT professional with a foundation in Python, SQL, programming fundamentals and database management, along with an interest in Artificial Intelligence and Machine Learning. I enjoy learning new technologies and building practical projects.</p>
+        <div class="actions">
+          <a class="btn" href="#projects">Explore My Work</a>
+          <a class="btn outline" href="#contact">Get In Touch</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="avatar" aria-label="Initials SK">SK</div>
+        <h2>Shital Kachare</h2>
+        <p>DA &amp; DS Aspirant · Python · AI &amp; ML</p>
+        <div class="mini-tags"><span>Problem Solving</span><span>Continuous Learning</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">A little about me</div><h2 class="section-title">Curious mind. Practical approach.</h2></div>
+      <div class="about-grid">
+        <div class="panel">
+          <p>I have completed my B.Sc. in Computer Science and a Data Analyst &amp; Data Science Professional certification. Through coursework and hands-on projects, I have developed practical knowledge of Python, SQL, data analysis, dashboards, Machine Learning, Deep Learning and AWS. I am looking for an opportunity to apply my technical foundation, improve my skills and contribute to a team.</p>
+        </div>
+        <div class="panel">
+          <h3>Quick Highlights</h3>
+          <div class="facts">
+            <div class="fact"><strong>8.32</strong><small>B.Sc. CGPA</small></div>
+            <div class="fact"><strong>5</strong><small>Technical projects</small></div>
+            <div class="fact"><strong>Python</strong><small>Core skill</small></div>
+            <div class="fact"><strong>AI / ML</strong><small>Learning focus</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">What I work with</div><h2 class="section-title">Technical Skills</h2><p class="lead">A mix of programming, databases, analytics and AI/ML fundamentals.</p></div>
+      <div class="skill-groups">
+        <div class="skill-box"><h3>Programming &amp; Database</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">OOP</span><span class="tag">MySQL</span><span class="tag">SQL Server</span><span class="tag">DBMS</span></div></div>
+        <div class="skill-box"><h3>AI &amp; Data Science</h3><div class="tags"><span class="tag">Artificial Intelligence</span><span class="tag">Machine Learning</span><span class="tag">Deep Learning</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Scikit-learn</span><span class="tag">TensorFlow / Keras</span></div></div>
+        <div class="skill-box"><h3>Tools &amp; Web</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Advanced Excel</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Django</span><span class="tag">AWS</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Selected work</div><h2 class="section-title">Projects I've built</h2><p class="lead">Practical projects across analytics, programming, machine learning and cloud data services.</p></div>
+      <div class="projects">
+        
+        <article class="project"><div class="project-top"><div class="project-icon">⌕</div><span class="tag">Machine Learning</span></div><h3>Customer Churn Prediction</h3><p>Built a classification project using customer churn data and explored machine learning models to predict whether a customer may leave a service.</p><div class="tags"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">Classification</span></div><a class="project-link" href="https://github.com/Shitalkachare21" target="_blank" rel="noopener">Explore GitHub profile ↗</a></article>
+        <article class="project"><div class="project-top"><div class="project-icon">◉</div><span class="tag">Deep Learning</span></div><h3>Fruit Image Classification</h3><p>Developed an image classification project using a CNN model with TensorFlow and Keras, with image processing using OpenCV.</p><div class="tags"><span class="tag">CNN</span><span class="tag">TensorFlow</span><span class="tag">OpenCV</span></div><a class="project-link" href="https://github.com/Shitalkachare21" target="_blank" rel="noopener">Explore GitHub profile ↗</a></article>
+        <article class="project"><div class="project-top"><div class="project-icon">▤</div><span class="tag">SQL</span></div><h3>SQL Bookstore Management</h3><p>Designed a relational bookstore database project around books, customers and orders to practise SQL queries and database concepts.</p><div class="tags"><span class="tag">SQL</span><span class="tag">Database Design</span><span class="tag">Queries</span></div><a class="project-link" href="https://github.com/Shitalkachare21" target="_blank" rel="noopener">Explore GitHub profile ↗</a></article>
+        <article class="project"><div class="project-top"><div class="project-icon">▥</div><span class="tag">Power BI</span></div><h3>Employee Attrition &amp; Workforce Analytics</h3><p>Created an interactive HR dashboard using the IBM HR dataset to explore employee attrition, salary, departments, job roles and workforce trends with Power Query and DAX.</p><div class="tags"><span class="tag">Power Query</span><span class="tag">DAX</span><span class="tag">Data Visualization</span></div><a class="project-link" href="https://github.com/Shitalkachare21/employee-attrition-workforce-analytics" target="_blank" rel="noopener">View project on GitHub ↗</a></article>
+        <article class="project"><div class="project-top"><div class="project-icon">☁</div><span class="tag">AWS</span></div><h3>Urban Air Quality Intelligence</h3><p>Created a cloud-based data analytics workflow using Amazon S3, AWS Glue and Athena to process and analyse air-quality data across multiple cities.</p><div class="tags"><span class="tag">Amazon S3</span><span class="tag">AWS Glue</span><span class="tag">Athena</span></div><a class="project-link" href="https://github.com/Shitalkachare21" target="_blank" rel="noopener">Explore GitHub profile ↗</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">My academic journey</div><h2 class="section-title">Education &amp; Certifications</h2></div>
+      <div class="education">
+        <article class="edu-card"><div class="edu-year">NOV 2022 – APR 2025</div><h3>B.Sc. Computer Science</h3><p>Pune Vidyarthi Griha’s College of Science &amp; Technology</p><span class="score">CGPA: 8.32</span></article>
+        <article class="edu-card"><div class="edu-year">2022</div><h3>HSC</h3><p>SMT. S.T. Mehta Women’s Jr. College, Ghatkopar</p><span class="score">47.83%</span></article>
+        <article class="edu-card"><div class="edu-year">2020</div><h3>SSC</h3><p>Sant Dnyaneshwar Vidya Mandir School, Ghatkopar</p><span class="score">75.80%</span></article>
+      </div>
+      <div class="cert"><strong>Professional Certification</strong><p style="color:#667085;margin-top:5px">Data Analyst &amp; Data Science Professional — NetTech India. Training included Advanced Excel, Python, SQL, Power BI, Tableau, AI and Machine Learning.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Let's connect</div><h2 class="section-title">Have an opportunity in mind?</h2><p class="lead">I would be happy to connect and discuss entry-level opportunities in IT, Python development, data and AI/ML.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>Professional Profiles</h3><p>Explore my projects and professional background.</p><div class="contact-links"><a href="https://github.com/Shitalkachare21" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/shital-kachare-78b57b371/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
+        <div class="contact-card"><h3>Location</h3><p>Ghatkopar, Mumbai, Maharashtra, India</p><p style="font-size:.88rem">Email: <a href="mailto:shitalkachare64@gmail.com">shitalkachare64@gmail.com</a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© <span id="year"></span> Shital Kachare · Designed with care.</footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>navLinks.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
